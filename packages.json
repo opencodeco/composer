@@ -2,7 +2,7 @@
     "packages": [],
     "includes": {
         "all.json": {
-            "sha1": "cd716b4baa020d16c94e08713cf7c7a47a2d73a0"
+            "sha1": "c8e24b0d103d54350deef021155297ba7b430f1e"
         }
     },
     "metadata-url": "/p2/%package%.json",
